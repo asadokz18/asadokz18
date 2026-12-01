@@ -13,87 +13,74 @@ growth.
 
 ## 👨‍💻 About Me
 
--   💻 Web Developer & SEO Specialist
--   🎓 BS Computer Science Graduate -- FATA University
--   🚀 Building modern and responsive web applications
--   🔍 Interested in SEO and Website Optimization
--   🌱 Always learning and exploring new technologies
--   💡 Passionate about problem-solving and clean code
--   🎯 Focused on improving my development and technical skills
+- 💻 Web Developer & SEO Specialist
+- 🎓 BS Computer Science Graduate – FATA University
+- 🚀 Building modern and responsive web applications
+- 🔍 Interested in SEO and Website Optimization
+- 🌱 Always learning and exploring new technologies
+- 💡 Passionate about problem-solving and clean code
+- 🎯 Focused on improving my development and technical skills
 
 ------------------------------------------------------------------------
 
 ## 🛠️ Tech Stack & Tools
 
-### 💻 Frontend Development
+### 🎨 Frontend Development
 
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&perline=6" alt="Frontend Technologies" />`{=html}
-```{=html}
-</p>
-```
-### ⚙️ Backend Development
+![Frontend
+Technologies](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&perline=6)
 
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=nodejs,express,php&perline=6" alt="Backend Technologies" />`{=html}
-```{=html}
-</p>
-```
+### 🖥️ Backend Development
+
+![Backend
+Technologies](https://skillicons.dev/icons?i=nodejs,express,php&perline=6)
+
 ### 🗄️ Database
 
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=mongodb,mysql&perline=6" alt="Database Technologies" />`{=html}
-```{=html}
-</p>
-```
+![Database
+Technologies](https://skillicons.dev/icons?i=mongodb,mysql&perline=6)
+
 ### 🔧 Tools & Platforms
 
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,npm&perline=6" alt="Development Tools" />`{=html}
-```{=html}
-</p>
-```
-### 🔍 SEO & Digital Marketing Tools
+![Development
+Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,npm&perline=6)
 
-```{=html}
-<p>
-```
-`<img src="https://cdn.simpleicons.org/googlesearchconsole/458CF5" height="45" alt="Google Search Console" />`{=html}
-`<img src="https://cdn.simpleicons.org/googleanalytics/E37400" height="45" alt="Google Analytics" />`{=html}
-`<img src="https://cdn.simpleicons.org/googleads/4285F4" height="45" alt="Google Ads" />`{=html}
-```{=html}
-</p>
-```
+### 📈 SEO & Digital Marketing
+
+![SEO](https://img.shields.io/badge/SEO-Search%20Engine%20Optimization-0A66C2?style=for-the-badge&logo=google&logoColor=white)
+![Google Search
+Console](https://img.shields.io/badge/Google_Search_Console-458CF5?style=for-the-badge&logo=google-search-console&logoColor=white)
+![Google
+Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=google-analytics&logoColor=white)
+![Google
+Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=google-ads&logoColor=white)
+![Ahrefs](https://img.shields.io/badge/Ahrefs-SEO_Tool-orange?style=for-the-badge)
+![SEMrush](https://img.shields.io/badge/SEMrush-SEO_Tool-FF642D?style=for-the-badge)
+
+**SEO Skills:** Keyword Research · On-Page SEO · Off-Page SEO ·
+Technical SEO · Website Optimization
 
 ------------------------------------------------------------------------
 
 ## 🛠️ What I Do
 
--   Frontend Development
--   Backend Development
--   Full Stack Web Development
--   REST API Development
--   Responsive Web Design
--   Database Management
--   Keyword Research
--   On-Page SEO
--   Off-Page SEO
--   Technical SEO
--   Website Optimization
+- Frontend Development
+- Backend Development
+- Full Stack Web Development
+- REST API Development
+- Responsive Web Design
+- Database Management
+- Keyword Research
+- On-Page SEO
+- Off-Page SEO
+- Technical SEO
+- Website Optimization
 
 ------------------------------------------------------------------------
 
 ## 🚀 Featured Projects
 
-### 1. CareerConnect -- Job Portal
+### 1. CareerConnect – Job Portal
 
 A modern job portal designed to connect job seekers and employers and
 make employment opportunities more accessible.
@@ -108,7 +95,7 @@ cards.
 
 **Live Demo:** [View Project](https://fata-uni-hostel.vercel.app)
 
-### 3. Hackathon SMIT -- MERN Application
+### 3. Hackathon SMIT – MERN Application
 
 A full-stack web application developed during the SMIT Hackathon using
 modern MERN technologies.
@@ -129,21 +116,14 @@ development skills.
 
 ## 📊 GitHub Statistics
 
-```{=html}
-<p align="center">
-```
-`<img src="https://github-readme-stats.vercel.app/api?username=asadokz18&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />`{=html}
-`<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asadokz18&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://streak-stats.demolab.com?user=asadokz18&theme=tokyonight&hide_border=true" alt="GitHub Streak" />`{=html}
-```{=html}
-</p>
-```
+![GitHub
+Stats](https://github-readme-stats.vercel.app/api?username=asadokz18&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top
+Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=asadokz18&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub
+Streak](https://streak-stats.demolab.com?user=asadokz18&theme=tokyonight&hide_border=true)
 
 ------------------------------------------------------------------------
 
@@ -153,36 +133,26 @@ development skills.
 
 FATA University
 
-2022 -- 2026
+2022 – 2026
 
 ------------------------------------------------------------------------
 
 ## 🎯 My Goals
 
--   Build impactful real-world projects
--   Improve my Full Stack Development skills
--   Become a professional Software Developer
--   Improve my SEO knowledge
--   Contribute to open-source projects
--   Learn and explore emerging technologies
+- Build impactful real-world projects
+- Improve my Full Stack Development skills
+- Become a professional Software Developer
+- Improve my SEO knowledge
+- Contribute to open-source projects
+- Learn and explore emerging technologies
 
 ------------------------------------------------------------------------
 
 ## 📫 Connect With Me
 
-```{=html}
-<p align="left">
-```
-`<a href="https://asadokz18-portfolio.vercel.app/">`{=html}
-`<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />`{=html}
-`</a>`{=html} `<a href="https://www.linkedin.com/in/asadokz18">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />`{=html}
-`</a>`{=html} `<a href="https://github.com/asadokz18">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />`{=html}
-`</a>`{=html}
-```{=html}
-</p>
-```
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=vercel&logoColor=white)](https://asadokz18-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asadokz18)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asadokz18)
 
 ------------------------------------------------------------------------
 
