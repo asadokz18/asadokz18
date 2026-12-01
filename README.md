@@ -1,6 +1,6 @@
 # Hi there, I'm Asad Ullah 👋
 
-### 🚀 Web Developer | SEO Specialist
+### Web Developer | SEO Specialist
 
 Welcome to my GitHub profile!
 
@@ -131,7 +131,11 @@ FATA University
 
 ## 📫 Connect With Me
 
-\<p align="left">   \<a href="[https://asadokz18-portfolio.vercel.app/](https://asadokz18-portfolio.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="[https://www.linkedin.com/in/asadokz18](https://www.linkedin.com/in/asadokz18)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/asadokz18](https://github.com/asadokz18)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
+Website: https://asadokz18-portfolio.vercel.app/
+
+LinkedIn: https://www.linkedin.com/in/asadokz18
+
+GitHub: https://github.com/asadokz18
 
 ---
 
