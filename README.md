@@ -80,20 +80,21 @@ Technical SEO · Website Optimization
 
 ## Featured Projects
 
-### 1. CareerConnect – Job Portal
-
-A modern job portal designed to connect job seekers and employers and
-make employment opportunities more accessible.
-
-**Live Demo:** [CareerConnect](https://careerconnect-kappa.vercel.app/)
-
-### 2. FATA University Hostel Management System
+### 1. FATA University Hostel Management System
 
 A web-based hostel management system featuring student registration,
 room allocation, fee management, complaints, notices, and digital ID
 cards.
 
 **Live Demo:** [View Project](https://fata-uni-hostel.vercel.app)
+
+### 2. CareerConnect – Job Portal
+
+A modern job portal designed to connect job seekers and employers and
+make employment opportunities more accessible.
+
+**Live Demo:** [CareerConnect](https://careerconnect-kappa.vercel.app/)
+
 
 ### 3. Hackathon SMIT – MERN Application
 
@@ -131,8 +132,6 @@ development skills.
   <img src="https://streak-stats.demolab.com?user=asadokz18&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-![GitHub
-Streak](https://streak-stats.demolab.com?user=asadokz18&theme=tokyonight&hide_border=true)
 
 ------------------------------------------------------------------------
 
