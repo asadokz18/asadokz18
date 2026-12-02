@@ -116,11 +116,13 @@ development skills.
 
 ## GitHub Statistics
 
-![GitHub
-Stats](https://github-readme-stats.vercel.app/api?username=asadokz18&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=asadokz18&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+</p>
 
-![Top
-Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=asadokz18&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asadokz18&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
 ![GitHub
 Streak](https://streak-stats.demolab.com?user=asadokz18&theme=tokyonight&hide_border=true)
