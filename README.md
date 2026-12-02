@@ -1,6 +1,6 @@
-# Hi there, I'm Asad Ullah 👋
+# Hi there, I'm Asad Ullah 
 
-### 🚀 Web Developer \| SEO Specialist
+### Web Developer \| SEO Specialist
 
 Welcome to my GitHub profile!
 
@@ -11,7 +11,7 @@ growth.
 
 ------------------------------------------------------------------------
 
-## 👨‍💻 About Me
+## About Me
 
 - 💻 Web Developer & SEO Specialist
 - 🎓 BS Computer Science Graduate – FATA University
@@ -23,29 +23,29 @@ growth.
 
 ------------------------------------------------------------------------
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
-### 🎨 Frontend Development
+### Frontend Development
 
 ![Frontend
 Technologies](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&perline=6)
 
-### 🖥️ Backend Development
+### Backend Development
 
 ![Backend
 Technologies](https://skillicons.dev/icons?i=nodejs,express,php&perline=6)
 
-### 🗄️ Database
+### Database
 
 ![Database
 Technologies](https://skillicons.dev/icons?i=mongodb,mysql&perline=6)
 
-### 🔧 Tools & Platforms
+### Tools & Platforms
 
 ![Development
 Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,npm&perline=6)
 
-### 📈 SEO & Digital Marketing
+### SEO & Digital Marketing
 
 ![SEO](https://img.shields.io/badge/SEO-Search%20Engine%20Optimization-0A66C2?style=for-the-badge&logo=google&logoColor=white)
 ![Google Search
@@ -78,7 +78,7 @@ Technical SEO · Website Optimization
 
 ------------------------------------------------------------------------
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 1. CareerConnect – Job Portal
 
@@ -114,7 +114,7 @@ development skills.
 
 ------------------------------------------------------------------------
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 ![GitHub
 Stats](https://github-readme-stats.vercel.app/api?username=asadokz18&show_icons=true&theme=tokyonight&hide_border=true)
@@ -148,7 +148,7 @@ FATA University
 
 ------------------------------------------------------------------------
 
-## 📫 Connect With Me
+## Connect With Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=vercel&logoColor=white)](https://asadokz18-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asadokz18)
